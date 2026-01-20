@@ -1,17 +1,78 @@
-# React + Vite
+# 🔐 Password Generator (React + Tailwind CSS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive Password Generator web application built using React and Tailwind CSS.  
+It helps users create strong and secure passwords with customizable options and instant clipboard copying.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- Generate random secure passwords
+- Adjustable password length (6–40 characters)
+- Option to include numbers
+- Option to include special characters
+- Real-time password strength indicator
+- One-click copy to clipboard
+- Clean dark UI with high contrast
+- Fully responsive design
+- Monospace password display for better readability
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Password-Generator
+- React (Hooks: useState, useEffect, useCallback, useRef)
+- Tailwind CSS
+- JavaScript (ES6+)
+
+
+## 📂 Project Structure
+
+src/
+├── App.jsx
+├── main.jsx
+├── index.css
+public/
+package.json
+README.md
+
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository
+git clone git clone https://github.com/ujjwaltyagivashishtha/Password-Generator.git
+
+2. Navigate to the project directory
+cd password-generator
+
+3. Install dependencies
+npm install
+
+4. Start the development server
+npm run dev
+
+Open your browser at:
+http://localhost:5173
+
+
+## 🧠 How It Works
+
+- Passwords are generated randomly based on selected options
+- useCallback optimizes password generation
+- useRef enables clipboard copy functionality
+- Password strength is calculated based on password length
+- Tailwind CSS handles all UI styling
+
+
+## 📈 Password Strength Criteria
+
+Length < 8   → Weak  
+Length 8–13  → Medium  
+Length ≥ 14  → Strong
+
+
+## 📄 License
+
+This project is open-source and free to use for learning and portfolio purposes.
+
+## 🙌 Author
+
+Ujjwal Tyagi
